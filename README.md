@@ -1,31 +1,29 @@
-# 📍 Greenview — Object Detection & Tracking
+# Greenview
 
-A computer vision project for real-time object detection, multi-object tracking, color recognition, and automated counting using YOLO and OpenCV.
+Greenview is a Python project that uses computer vision (YOLOv8) to detect objects, vegetation, or other features in images and videos. It is designed for easy setup and usage, making it suitable for research, analysis, or personal projects.
 
-## 🚀 Features
+---
 
-- 🔍 YOLO-based object detection
-- 🎯 Multi-object tracking
-- 📊 Object counting
-- 🎨 Color detection
-- 📽️ Video input/output processing
+## 📝 Features
 
-## 📂 Project Files
+- Object detection using YOLOv8 models  
+- Supports images and videos (`.jpg`, `.png`, `.mp4`)  
+- Save results or display them in real-time  
+- Easily extendable for custom datasets  
 
-| File | Description |
-|------|-------------|
-| `color_detect.py` | Detects colored objects |
-| `yolo_detect.py` | YOLO object detection |
-| `yolo_track_count.py` | Tracks and counts objects |
-| `video_test.py` | Test script for sample video |
-| `yolo_count.py` | Counting logic (helper) |
-| `yolo_video.py` | Video processing helper |
-| `apple1.jpg` | Test image |
-| `yolov8n.pt` | YOLO model weights |
+---
 
-## 🛠️ Installation
+## 📦 Requirements
 
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/Mukhammadjon42/Greenview.git
-   cd Greenview
+Install the necessary Python packages using the provided `requirements.txt`:
+
+```bash
+# (Optional) create and activate a virtual environment first
+python -m venv venv
+# On Windows
+venv\Scripts\activate
+# On macOS/Linux
+source venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
